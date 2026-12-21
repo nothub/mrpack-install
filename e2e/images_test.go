@@ -12,7 +12,7 @@ const (
 	// Each labrinth bump means re-checking seedDump, metaSchema, metaSeed and
 	// allScopes below against the image's org.opencontainers.image.revision
 	// label, which TestMain logs.
-	imageLabrinth = "ghcr.io/modrinth/labrinth:prod@sha256:d173735a9a861a02de100382fd649e9988e0694648b6e47d935b7e8de5937f9c"
+	imageLabrinth = "ghcr.io/modrinth/labrinth:prod@sha256:0ef070b8a4a4594ce8b6f416bc589550d3681cfb3992e952950a1f28b87e8892"
 )
 
 const (
